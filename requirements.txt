@@ -1,0 +1,7 @@
+tkinter
+threading
+zipfile
+os
+shutil
+pathlib
+queue
